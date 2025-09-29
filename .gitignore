@@ -1,0 +1,9 @@
+﻿obj
+MemoryCaptures
+Logs
+Library
+.idea
+Assembly-CSharp.csproj
+Assembly-CSharp-Editor.csproj
+FlappyBird.sln
+*.csproj
