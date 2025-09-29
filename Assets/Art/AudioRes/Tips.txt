@@ -1,0 +1,3 @@
+Music 背景音乐
+Sound 音效
+Voice 人声
