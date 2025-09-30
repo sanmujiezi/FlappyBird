@@ -1,4 +1,5 @@
 using System;
+using Game.GameEvent;
 using UnityEngine;
 using UnityEngine.UI;
 using QFramework;
@@ -8,7 +9,7 @@ namespace QFramework.FlappyBird
 	public class UIGameMainPanelData : UIPanelData
 	{
 	}
-	public partial class UIGameMainPanel : UIPanel
+	public partial class UIGameMainPanel : UIPanel,ICanRegisterEvent
 	{
 		protected override void OnInit(IUIData uiData = null)
 		{
@@ -23,6 +24,12 @@ namespace QFramework.FlappyBird
 			{
 				BestScoreText.text = "Best: " + score.ToString();
 			}).UnRegisterWhenGameObjectDestroyed(gameObject);
+
+			this.RegisterEvent<GameEvent.AddScoreEvent>((e) =>
+			{
+				OnAddScore();
+			}).UnRegisterWhenGameObjectDestroyed(this);
+
 		}
 		
 		protected override void OnOpen(IUIData uiData = null)
@@ -51,6 +58,16 @@ namespace QFramework.FlappyBird
 		
 		protected override void OnClose()
 		{
+		}
+
+		private void OnAddScore()
+		{
+			mAddScoreEffect.Play("AddScore");
+		}
+
+		public IArchitecture GetArchitecture()
+		{
+			return FlappyBird.Interface;
 		}
 	}
 }

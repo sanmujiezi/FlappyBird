@@ -5,7 +5,7 @@ using QFramework;
 
 namespace QFramework.FlappyBird
 {
-	// Generate Id:a712c389-fe10-439c-8de0-69c94853a646
+	// Generate Id:c78c683a-ae8f-4ba1-aa0e-3be092f12589
 	public partial class UIGameMainPanel
 	{
 		public const string Name = "UIGameMainPanel";
@@ -17,7 +17,7 @@ namespace QFramework.FlappyBird
 		[SerializeField]
 		public TMPro.TextMeshProUGUI TipsText;
 		[SerializeField]
-		public UnityEngine.GameObject mAddScoreEffect;
+		public UnityEngine.Animator mAddScoreEffect;
 		
 		private UIGameMainPanelData mPrivateData = null;
 		

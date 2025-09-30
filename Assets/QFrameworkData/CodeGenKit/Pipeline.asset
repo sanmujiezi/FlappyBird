@@ -18,15 +18,9 @@ MonoBehaviour:
     GameObject: {fileID: 0}
     From: 0
     NameToFullName: []
-    BindInfos:
-    - TypeName: Transform
-      PathToRoot: PipeGenratorPos
-      MemberName: PipeGenratorPos
-    - TypeName: Transform
-      PathToRoot: PipeTemplete
-      MemberName: PipeTemplete
+    BindInfos: []
     ScriptsFolder: Assets/Scripts/Game
-    ClassName: PipeGenerator
-    Namespace: QFramework.Example
+    ClassName: PlayerStartScenes
+    Namespace: QFramework.FlappyBird
     MainCode: 
     DesignerCode: 

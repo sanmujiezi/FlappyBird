@@ -19,6 +19,8 @@ namespace QFramework.FlappyBird
         protected override void Init()
         {
             this.RegisterUtility(new StorageUntility());
+            this.RegisterUtility(new ScenesLoader());
+            this.RegisterSystem(new StageAniSystem());
             storageUntility = GetUtility<StorageUntility>();
             BestScore.Value = storageUntility.LoadInt(nameof(BestScore));
 
